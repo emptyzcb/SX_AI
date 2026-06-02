@@ -1,0 +1,20 @@
+# ESP-IDF generated files
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+**/managed_components/
+
+# Local caches and editor settings
+**/.cache/
+**/.claude/
+**/.vscode/
+**/__pycache__/
+**/*.py[cod]
+
+# Local logs
+**/*.log
+**/log.txt
+
+# Bundled local tooling
+**/ffmpeg/
+
